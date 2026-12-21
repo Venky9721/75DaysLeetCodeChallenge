@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0010-regular-expression-matching](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0010-regular-expression-matching) |
 | [0070-climbing-stairs](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0410-split-array-largest-sum](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Venky9721/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
